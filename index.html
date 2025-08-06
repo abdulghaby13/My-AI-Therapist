@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المساعد النفسي 🤖</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="app-container">
+        <button id="toggle-sidebar-btn" class="toggle-btn">&#9776;</button>
+
+        <div class="sidebar hidden">
+            <div class="lang-selector-container">
+                <select id="language-select">
+                    <option value="ar">العربية</option>
+                    <option value="en">English</option>
+                </select>
+            </div>
+            <div class="sidebar-header">
+                <h3 id="sidebar-title">محادثات سابقة</h3>
+                <button id="new-chat-btn" title="محادثة جديدة">+</button>
+            </div>
+            <ul id="chat-list">
+            </ul>
+            <div class="user-info">
+                <span id="user-greeting"></span>
+                <a href="{{ url_for('logout') }}" id="logout-link" class="logout-btn">خروج</a>
+            </div>
+        </div>
+
+        <div class="main-chat">
+            <div id="chat-container">
+            </div>
+            <div id="input-container">
+                <input type="text" id="user-input" placeholder="اكتب رسالتك...">
+                <button id="send-button">إرسال</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // 🆕 تعريف متغير JavaScript باسم المستخدم من Flask مباشرةً
+        const username = "{{ current_user.username }}";
+    </script>
+    <!-- ✅ تم تضمين ملف app.js الذي سيحتوي على منطق الواجهة الأمامية -->
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

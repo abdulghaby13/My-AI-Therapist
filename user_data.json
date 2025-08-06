@@ -1,0 +1,40 @@
+{
+    "chat_history": [
+        {
+            "message": "هلا",
+            "emotion": "neutral",
+            "timestamp": "2025-08-05T02:48:42.380025"
+        },
+        {
+            "message": "hi",
+            "emotion": "sadness",
+            "timestamp": "2025-08-05T02:54:23.226598"
+        },
+        {
+            "message": "hy",
+            "emotion": "sadness",
+            "timestamp": "2025-08-05T03:38:57.412538"
+        },
+        {
+            "message": "مم",
+            "emotion": "neutral",
+            "timestamp": "2025-08-05T03:41:42.482544"
+        },
+        {
+            "message": "my aboud",
+            "emotion": "sadness",
+            "timestamp": "2025-08-05T03:42:20.973056"
+        },
+        {
+            "message": "am good",
+            "emotion": "happy",
+            "timestamp": "2025-08-05T03:42:34.178135"
+        },
+        {
+            "message": "jj",
+            "emotion": "sadness",
+            "timestamp": "2025-08-05T03:42:46.061120"
+        }
+    ],
+    "goals": []
+}
