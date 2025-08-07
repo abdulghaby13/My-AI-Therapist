@@ -55,7 +55,7 @@ def analyze_sentiment(text):
         return "prediction_error"
 
 # 🔐 استبدل هذا المفتاح بمفتاحك الحقيقي
-GEMINI_API_KEY = "AIzaSyB4VX5JsIVi4aPjyVvuWdcQ7Pp5dmP0_XM"
+GEMINI_API_KEY = ""
 GEMINI_API_URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent"
 
 # --- تتبع المشاعر والأهداف ---
